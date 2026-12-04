@@ -25,5 +25,5 @@ Me apasiona asegurar la calidad del software desde adentro: combino mi formació
 
 ### 📫 Contacto
 * **Mail:** jimenacarracedo88@gmail.com
-* **LinkedIn:** [://linkedin.com](https://www.://linkedin.com/jimena-carracedo-28372189/)
+* **LinkedIn:** [://linkedin.com](https://www.linkedin.com/in/jimena-carracedo-28372189)
 * **Ubicación:** Rosario, Santa Fe, Argentina
